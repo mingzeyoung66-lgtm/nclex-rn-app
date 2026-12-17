@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="68" fill="#EEF9EE"/>
+  <text x="32" y="30" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" font-weight="700" fill="#2E7D32">头部与神经 · NCLEX-RN 高频中英双语图谱</text>
+  <text x="32" y="54" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="20" font-weight="700" fill="#1B2E1E">脑脊液循环与颅内压增高 (ICP) (CSF Circulation &amp; Increased ICP)</text>
+  <line x1="0" y1="68" x2="960" y2="68" stroke="#BFE6C1" stroke-width="2"/>
+  <line x1="480" y1="95" x2="480" y2="445" stroke="#DCECD9" stroke-width="3" stroke-dasharray="6,6"/>
+  <line x1="464" y1="170" x2="480" y2="170" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="480" cy="170" r="5" fill="#4CAF50"/>
+  <rect x="32" y="88" width="432" height="165" rx="12" fill="#EEF9EE" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="54" cy="114" r="12" fill="#4CAF50"/>
+  <text x="54" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="74" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#1B5E20">脉络丛</text>
+  <text x="74" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Choroid Plexus</text>
+  <text x="50" y="170" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">侧脑室分泌脑脊液(CSF)，正常清亮无色</text>
+  <line x1="496" y1="170" x2="480" y2="170" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="480" cy="170" r="5" fill="#F59E0B"/>
+  <rect x="496" y="88" width="432" height="165" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="518" cy="114" r="12" fill="#F59E0B"/>
+  <text x="518" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="538" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#92400E">侧/第三/第四脑室</text>
+  <text x="538" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Lateral / 3rd / 4th Ventricles</text>
+  <text x="514" y="170" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">脑脊液循环通道，阻塞致梗阻性脑积水</text>
+  <line x1="464" y1="353" x2="480" y2="353" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="480" cy="353" r="5" fill="#DC2626"/>
+  <rect x="32" y="271" width="432" height="165" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="54" cy="297" r="12" fill="#DC2626"/>
+  <text x="54" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="74" y="302" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#991B1B">蛛网膜下腔</text>
+  <text x="74" y="323" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Subarachnoid Space</text>
+  <text x="50" y="353" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">腰穿(L3-L4/L4-L5)抽取脑脊液与测压部位</text>
+  <line x1="496" y1="353" x2="480" y2="353" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="480" cy="353" r="5" fill="#0D9488"/>
+  <rect x="496" y="271" width="432" height="165" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="518" cy="297" r="12" fill="#0D9488"/>
+  <text x="518" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="538" y="302" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#115E59">库欣三联征</text>
+  <text x="538" y="323" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Cushing's Triad</text>
+  <text x="514" y="353" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">收缩压↑脉压差大 + 心率↓(心动过缓) + 呼吸不规则</text>
+  <rect x="32" y="478" width="896" height="58" rx="12" fill="#F4FAF4" stroke="#4CAF50" stroke-width="2"/>
+  <text x="52" y="512" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#1B5E20">NCLEX 核心考点：ICP 增高最早最敏感指标：意识水平改变(LOC↓)；晚期出现 Cushing 三联征</text>
+</svg>

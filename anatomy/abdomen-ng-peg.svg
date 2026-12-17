@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="68" fill="#EEF9EE"/>
+  <text x="32" y="30" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" font-weight="700" fill="#2E7D32">肝胆胰脾胃肠 · NCLEX-RN 高频中英双语图谱</text>
+  <text x="32" y="54" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="20" font-weight="700" fill="#1B2E1E">鼻胃管 (NG) 与胃造瘘 (PEG) 护理 (NG Tube &amp; PEG Feeding Anatomy)</text>
+  <line x1="0" y1="68" x2="960" y2="68" stroke="#BFE6C1" stroke-width="2"/>
+  <line x1="480" y1="95" x2="480" y2="445" stroke="#DCECD9" stroke-width="3" stroke-dasharray="6,6"/>
+  <line x1="464" y1="170" x2="480" y2="170" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="480" cy="170" r="5" fill="#4CAF50"/>
+  <rect x="32" y="88" width="432" height="165" rx="12" fill="#EEF9EE" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="54" cy="114" r="12" fill="#4CAF50"/>
+  <text x="54" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="74" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#1B5E20">置管长度测量</text>
+  <text x="74" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">NEX Measurement</text>
+  <text x="50" y="166" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="12.5" fill="#1B2E1E">鼻尖(Nose) → 耳垂(Earlobe) → 剑突(Xiph</text>
+  <text x="50" y="186" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="12.5" fill="#1B2E1E">oid)</text>
+  <line x1="496" y1="170" x2="480" y2="170" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="480" cy="170" r="5" fill="#F59E0B"/>
+  <rect x="496" y="88" width="432" height="165" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="518" cy="114" r="12" fill="#F59E0B"/>
+  <text x="518" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="538" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#92400E">位置确认</text>
+  <text x="538" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Placement Verification</text>
+  <text x="514" y="170" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">首次置管 X 线确认(金标准)；日常查胃液 pH ≤5.5</text>
+  <line x1="464" y1="353" x2="480" y2="353" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="480" cy="353" r="5" fill="#DC2626"/>
+  <rect x="32" y="271" width="432" height="165" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="54" cy="297" r="12" fill="#DC2626"/>
+  <text x="54" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="74" y="302" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#991B1B">胃残留量评估</text>
+  <text x="74" y="323" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Gastric Residual</text>
+  <text x="50" y="353" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">抽吸残留液 ≤100–250 mL 须回输(防电解质丢失)</text>
+  <line x1="496" y1="353" x2="480" y2="353" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="480" cy="353" r="5" fill="#0D9488"/>
+  <rect x="496" y="271" width="432" height="165" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="518" cy="297" r="12" fill="#0D9488"/>
+  <text x="518" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="538" y="302" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#115E59">胃造瘘管护理</text>
+  <text x="538" y="323" font-family="Arial" font-size="13" font-weight="700" fill="#334155">PEG Tube Care</text>
+  <text x="514" y="353" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">每日温水清洁造口周围皮肤，给药前后各用 30 mL 温水冲管</text>
+  <rect x="32" y="478" width="896" height="58" rx="12" fill="#F4FAF4" stroke="#4CAF50" stroke-width="2"/>
+  <text x="52" y="512" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#1B5E20">NCLEX 核心考点：确认 NG 管位置金标准=X 线胸腹片；鼻饲时床头抬高 ≥30–45° 并保持 30–60 分钟防误吸</text>
+</svg>

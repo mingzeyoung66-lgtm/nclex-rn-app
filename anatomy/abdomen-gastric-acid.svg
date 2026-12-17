@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="68" fill="#EEF9EE"/>
+  <text x="32" y="30" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" font-weight="700" fill="#2E7D32">肝胆胰脾胃肠 · NCLEX-RN 高频中英双语图谱</text>
+  <text x="32" y="54" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="20" font-weight="700" fill="#1B2E1E">胃壁细胞泌酸与抑酸药靶点 (Gastric Parietal Cells &amp; Ulcer Meds)</text>
+  <line x1="0" y1="68" x2="960" y2="68" stroke="#BFE6C1" stroke-width="2"/>
+  <line x1="480" y1="95" x2="480" y2="445" stroke="#DCECD9" stroke-width="3" stroke-dasharray="6,6"/>
+  <line x1="464" y1="170" x2="480" y2="170" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="480" cy="170" r="5" fill="#4CAF50"/>
+  <rect x="32" y="88" width="432" height="165" rx="12" fill="#EEF9EE" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="54" cy="114" r="12" fill="#4CAF50"/>
+  <text x="54" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="74" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#1B5E20">胃壁细胞质子泵</text>
+  <text x="74" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Parietal Cells (H+/K+ ATPase)</text>
+  <text x="50" y="166" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="12.5" fill="#1B2E1E">分泌胃酸(HCl)与内因子(吸收 Vit B12，缺乏致恶性贫血</text>
+  <text x="50" y="186" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="12.5" fill="#1B2E1E">)</text>
+  <line x1="496" y1="170" x2="480" y2="170" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="480" cy="170" r="5" fill="#F59E0B"/>
+  <rect x="496" y="88" width="432" height="165" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="518" cy="114" r="12" fill="#F59E0B"/>
+  <text x="518" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="538" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#92400E">质子泵抑制剂</text>
+  <text x="538" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">PPIs (Omeprazole)</text>
+  <text x="514" y="170" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">最强抑酸，长期用警惕骨折(骨质疏松)与艰难梭菌(C. diff)</text>
+  <line x1="464" y1="353" x2="480" y2="353" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="480" cy="353" r="5" fill="#DC2626"/>
+  <rect x="32" y="271" width="432" height="165" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="54" cy="297" r="12" fill="#DC2626"/>
+  <text x="54" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="74" y="302" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#991B1B">H2 受体拮抗剂</text>
+  <text x="74" y="323" font-family="Arial" font-size="13" font-weight="700" fill="#334155">H2 Blockers (Famotidine)</text>
+  <text x="50" y="353" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">阻断组胺刺激泌酸，睡前服用效果佳</text>
+  <line x1="496" y1="353" x2="480" y2="353" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="480" cy="353" r="5" fill="#0D9488"/>
+  <rect x="496" y="271" width="432" height="165" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="518" cy="297" r="12" fill="#0D9488"/>
+  <text x="518" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="538" y="302" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#115E59">胃溃疡 vs 十二指肠溃疡</text>
+  <text x="538" y="323" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Gastric vs Duodenal Ulcer</text>
+  <text x="514" y="353" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">胃溃疡进食后痛(体重↓)；十二指肠溃疡空腹/夜间痛，进食缓解</text>
+  <rect x="32" y="478" width="896" height="58" rx="12" fill="#F4FAF4" stroke="#4CAF50" stroke-width="2"/>
+  <text x="52" y="512" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#1B5E20">NCLEX 核心考点：PPI(-prazole) 早餐前 30–60 分钟空腹服；硫糖铝(Sucralfate)饭前 1 小时单服防影响其他药吸收</text>
+</svg>

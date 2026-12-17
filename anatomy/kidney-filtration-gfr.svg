@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="480" y="38" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="22" font-weight="700" fill="#1B2E1E">Glomerular Filtration Barrier &amp; GFR Regulation 肾小球滤过屏障与 GFR 调控</text>
+  <line x1="80" y1="54" x2="880" y2="54" stroke="#DCECD9" stroke-width="2"/>
+
+  <!-- Bowman's Capsule -->
+  <path d="M 330 140 C 210 140, 190 250, 190 300 C 190 380, 260 440, 360 440 L 420 440 L 420 490 L 480 490 L 480 440 L 520 440 C 600 440, 640 380, 640 310 C 640 210, 560 140, 480 140" fill="#F4FAF4" stroke="#4CAF50" stroke-width="4"/>
+  <!-- Afferent Arteriole (wider) -->
+  <path d="M 110 200 L 310 200 C 340 200, 355 215, 365 235" fill="none" stroke="#DC2626" stroke-width="26" stroke-linecap="round"/>
+  <path d="M 110 200 L 310 200 C 340 200, 355 215, 365 235" fill="none" stroke="#FCA5A5" stroke-width="14" stroke-linecap="round"/>
+  <!-- Efferent Arteriole (narrower) -->
+  <path d="M 480 235 C 500 210, 520 200, 690 200" fill="none" stroke="#B91C1C" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 480 235 C 500 210, 520 200, 690 200" fill="none" stroke="#FECACA" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Glomerulus Capillary Tuft -->
+  <g stroke="#DC2626" stroke-width="12" fill="none" stroke-linecap="round">
+    <path d="M 355 240 C 310 260, 310 330, 370 350 C 430 370, 480 330, 470 280 C 460 230, 380 235, 365 280 C 350 325, 420 380, 495 340 C 540 315, 530 250, 480 240"/>
+  </g>
+  <g stroke="#FCA5A5" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M 355 240 C 310 260, 310 330, 370 350 C 430 370, 480 330, 470 280 C 460 230, 380 235, 365 280 C 350 325, 420 380, 495 340 C 540 315, 530 250, 480 240"/>
+  </g>
+
+  <!-- Filtration arrows -->
+  <g fill="#2E7D32" font-family="Arial" font-size="18" font-weight="700">
+    <text x="415" y="405">↓ Filtrate 原尿 (GFR ~125 mL/min)</text>
+  </g>
+
+  <!-- Labels Left -->
+  <g font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" fill="#1B2E1E">
+    <text x="30" y="155" font-weight="700" fill="#DC2626">Afferent Arteriole</text>
+    <text x="30" y="174">入球小动脉（管径较粗）</text>
+    <line x1="175" y1="178" x2="215" y2="195" stroke="#64748B" stroke-width="1.5"/>
+
+    <text x="30" y="295" font-weight="700" fill="#2E7D32">Bowman's Capsule</text>
+    <text x="30" y="314">肾小囊（收集原尿）</text>
+    <line x1="165" y1="304" x2="195" y2="304" stroke="#64748B" stroke-width="1.5"/>
+
+    <text x="30" y="470" font-weight="700" fill="#1B2E1E">Proximal Tubule (PCT)</text>
+    <text x="30" y="489">近曲小管入口</text>
+    <line x1="210" y1="478" x2="415" y2="478" stroke="#64748B" stroke-width="1.5"/>
+  </g>
+
+  <!-- Labels Right -->
+  <g font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" fill="#1B2E1E">
+    <text x="695" y="160" font-weight="700" fill="#B91C1C">Efferent Arteriole</text>
+    <text x="695" y="179">出球小动脉（管径较细→维持高压）</text>
+    <line x1="690" y1="175" x2="640" y2="195" stroke="#64748B" stroke-width="1.5"/>
+  </g>
+
+  <!-- 3-Layer Barrier Box -->
+  <rect x="665" y="240" width="270" height="270" rx="12" fill="#EEF9EE" stroke="#4CAF50" stroke-width="2"/>
+  <text x="800" y="268" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#1B5E20">滤过屏障三层结构 (3 Layers)</text>
+  <g font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">
+    <text x="682" y="300" font-weight="700">1. Fenestrated Endothelium</text>
+    <text x="682" y="318">有孔毛细血管内皮（阻挡血细胞）</text>
+    <text x="682" y="352" font-weight="700">2. Glomerular Basement Membrane</text>
+    <text x="682" y="370">肾小球基膜（带负电荷，阻挡白蛋白）</text>
+    <text x="682" y="404" font-weight="700">3. Podocytes &amp; Slit Diaphragm</text>
+    <text x="682" y="422">足细胞与裂孔膜（最精细分子筛）</text>
+    <line x1="682" y1="440" x2="918" y2="440" stroke="#BFE6C1" stroke-width="1.5"/>
+    <text x="682" y="464" font-weight="700" fill="#DC2626">NCLEX 临床红旗：</text>
+    <text x="682" y="484">屏障受损 → 蛋白尿 / 血尿 / 低白蛋白水肿</text>
+  </g>
+</svg>

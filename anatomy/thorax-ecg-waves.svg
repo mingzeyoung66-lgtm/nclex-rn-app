@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="68" fill="#EEF9EE"/>
+  <text x="32" y="30" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" font-weight="700" fill="#2E7D32">心肺与胸腔 · NCLEX-RN 高频中英双语图谱</text>
+  <text x="32" y="54" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="20" font-weight="700" fill="#1B2E1E">心电图波形与正常间期 (ECG Waveform &amp; Normal Intervals)</text>
+  <line x1="0" y1="68" x2="960" y2="68" stroke="#BFE6C1" stroke-width="2"/>
+  <line x1="480" y1="95" x2="480" y2="445" stroke="#DCECD9" stroke-width="3" stroke-dasharray="6,6"/>
+  <line x1="464" y1="170" x2="480" y2="170" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="480" cy="170" r="5" fill="#4CAF50"/>
+  <rect x="32" y="88" width="432" height="165" rx="12" fill="#EEF9EE" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="54" cy="114" r="12" fill="#4CAF50"/>
+  <text x="54" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="74" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#1B5E20">P 波</text>
+  <text x="74" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">P Wave</text>
+  <text x="50" y="170" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">心房除极，窦性心律每个 QRS 前均有直立 P 波</text>
+  <line x1="496" y1="170" x2="480" y2="170" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="480" cy="170" r="5" fill="#F59E0B"/>
+  <rect x="496" y="88" width="432" height="165" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="518" cy="114" r="12" fill="#F59E0B"/>
+  <text x="518" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="538" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#92400E">PR 间期（3–5 小格）</text>
+  <text x="538" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">PR Interval (0.12–0.20s)</text>
+  <text x="514" y="170" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">心房至心室传导时间，延长提示 AV Block</text>
+  <line x1="464" y1="353" x2="480" y2="353" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="480" cy="353" r="5" fill="#DC2626"/>
+  <rect x="32" y="271" width="432" height="165" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="54" cy="297" r="12" fill="#DC2626"/>
+  <text x="54" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="74" y="302" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#991B1B">QRS 波群（&lt;3 小格）</text>
+  <text x="74" y="323" font-family="Arial" font-size="13" font-weight="700" fill="#334155">QRS Complex (&lt;0.12s)</text>
+  <text x="50" y="353" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">心室除极，宽大畸形提示室早(PVC)或室速(VT)</text>
+  <line x1="496" y1="353" x2="480" y2="353" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="480" cy="353" r="5" fill="#0D9488"/>
+  <rect x="496" y="271" width="432" height="165" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="518" cy="297" r="12" fill="#0D9488"/>
+  <text x="518" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="538" y="302" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#115E59">ST 段与 T 波</text>
+  <text x="538" y="323" font-family="Arial" font-size="13" font-weight="700" fill="#334155">ST Segment &amp; T Wave</text>
+  <text x="514" y="353" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">ST 抬高=透壁心梗；高尖 T 波=高血钾；U 波=低血钾</text>
+  <rect x="32" y="478" width="896" height="58" rx="12" fill="#F4FAF4" stroke="#4CAF50" stroke-width="2"/>
+  <text x="52" y="512" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#1B5E20">NCLEX 核心考点：PR &gt; 0.20s 房室传导阻滞；QRS &gt; 0.12s 室性心律或束支阻滞；QT 延长防尖端扭转室速</text>
+</svg>

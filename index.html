@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>国际护士练习题</title>
+  <meta name="theme-color" content="#3898EC" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="国际护士题库" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-locked">
+  <div id="authGateOverlay" class="auth-gate-overlay" role="dialog" aria-modal="true" aria-labelledby="authGateTitle">
+    <div class="auth-gate-card">
+      <div class="auth-gate-badge">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      </div>
+      <h1 class="auth-gate-title" id="authGateTitle">国际护士练习题 · 登录</h1>
+      <p class="auth-gate-sub">请登录账号以同步做题进度、错题本、收藏与 FSRS 复习曲线</p>
+      <form id="authLoginForm" autocomplete="on">
+        <div class="auth-field">
+          <label for="authEmailInput">账号邮箱</label>
+          <input type="email" id="authEmailInput" class="auth-input" placeholder="请输入分配的邮箱" autocomplete="username" required />
+        </div>
+        <div class="auth-field">
+          <label for="authPasswordInput">登录密码</label>
+          <input type="password" id="authPasswordInput" class="auth-input" placeholder="请输入密码" autocomplete="current-password" required />
+        </div>
+        <div class="auth-error" id="authErrorText" role="alert"></div>
+        <button type="submit" class="auth-submit-btn" id="authSubmitBtn">登录</button>
+      </form>
+      <p class="auth-quiet-note">本系统为受控授权使用，账号请联系管理员获取。</p>
+    </div>
+  </div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="brandHomeBtn">
+        <div class="brand-title">国际护士练习题</div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <button class="nav-item active" data-tab="qbank">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          题库
+        </button>
+        <button class="nav-item" data-tab="study">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          学习
+        </button>
+        <button class="nav-item" data-tab="review">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+          复习
+        </button>
+        <button class="nav-item" data-tab="bookmarks">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          收藏
+        </button>
+        <button class="nav-item" data-tab="profile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          个人
+        </button>
+      </nav>
+
+      <div class="topbar-meta"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. 题库（先选后做 + CAT 入口） -->
+    <section id="view-qbank" class="view active">
+      <div id="resumeSessionBanner" class="card resume-banner" style="display: none;"></div>
+
+      <div class="cat-banner">
+        <div>
+          <h2>CAT 自适应模拟考</h2>
+          <p>模拟真实 NCLEX-RN 自适应机制：从 Lv.3 起抽，越做越难、越错越易，交卷后生成难度走势图与通过概率评估。</p>
+        </div>
+        <div class="cat-actions">
+          <button class="btn btn-primary" id="startCat30Btn">开始 30 题快速 CAT</button>
+          <button class="btn" id="startCat60Btn">60 题进阶 CAT</button>
+        </div>
+      </div>
+
+      <!-- 首页：医学英语词根词缀闪卡板块 -->
+      <div class="roots-hero-card">
+        <div class="roots-hero-left">
+          <div class="roots-ai-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            FSRS 智能记忆曲线
+          </div>
+          <h2>闪卡 · 医学英语词根词缀与临床缩写</h2>
+          <p>收录 450 张高频医学闪卡（350 词根词缀含心肝脾肺肾 + 100 病历临床缩写），按 A–Z 排序，支持总览列表与三档 FSRS 智能记忆曲线。</p>
+        </div>
+        <div class="roots-hero-actions">
+          <button class="btn btn-primary btn-lg" id="openRootsFlashcardBtn">开始词根闪卡</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">按知识点板块组卷</div>
+            <div class="card-sub">先选板块与筛选条件，点击「开始练习」后再进入答题并计时</div>
+          </div>
+          <button class="btn btn-sm" id="selectAllDomainsBtn">全选 / 重置</button>
+        </div>
+
+        <div class="domain-grid" id="domainGrid"></div>
+
+        <div class="filter-row">
+          <div class="filter-label">按题型划分</div>
+          <div class="pill-group" id="filterFormatPills">
+            <button class="pill active" data-val="all">全部题型</button>
+            <button class="pill" data-val="traditional">传统题型 (单选 / SATA)</button>
+            <button class="pill" data-val="ngn">NGN 新题型</button>
+            <button class="pill" data-val="uworld">U题（全部）</button>
+            <button class="pill" data-val="uworld-sa">U题 · 自测卷</button>
+            <button class="pill" data-val="uworld-ngn">U题 · NGN新题型</button>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="filter-label">题目范围</div>
+          <div class="pill-group" id="filterScopePills">
+            <button class="pill active" data-val="all">全部</button>
+            <button class="pill" data-val="unanswered">未做</button>
+            <button class="pill" data-val="wrong">错题</button>
+            <button class="pill" data-val="bookmarked">已收藏</button>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="filter-label">难度筛选（1–5 分）</div>
+          <div class="pill-group" id="filterDiffPills">
+            <button class="pill active" data-val="all">全部难度</button>
+            <button class="pill" data-val="1">Lv.1 基础</button>
+            <button class="pill" data-val="2">Lv.2 理解</button>
+            <button class="pill" data-val="3">Lv.3 分析</button>
+            <button class="pill" data-val="4">Lv.4 优先排序</button>
+            <button class="pill" data-val="5">Lv.5 高难综合</button>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="filter-label">题量与模式</div>
+          <div class="pill-group" id="filterCountPills" style="margin-bottom: 8px;">
+            <button class="pill active" data-val="10">10 题</button>
+            <button class="pill" data-val="20">20 题</button>
+            <button class="pill" data-val="30">30 题</button>
+            <button class="pill" data-val="50">50 题</button>
+            <button class="pill" data-val="9999">全部匹配</button>
+          </div>
+          <div class="pill-group" id="filterModePills">
+            <button class="pill active" data-val="practice">练习模式（逐题看解析）</button>
+            <button class="pill" data-val="exam">考试模式（交卷看解析）</button>
+          </div>
+        </div>
+
+        <div id="uworldManageBar" class="uworld-manage-bar" style="display:none;">
+          <span id="uworldProgressText">U题选项进度：0 / 0</span>
+          <button class="btn btn-sm" id="exportUworldJsBtn" type="button">💾 导出最新 uworld-extra.js</button>
+        </div>
+
+        <div class="builder-footer">
+          <div class="match-summary">当前筛选匹配 <strong id="matchCountText">0</strong> 题</div>
+          <button class="btn btn-primary btn-lg" id="startPracticeBtn">开始练习</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 沉浸式做题视图（独立进入） -->
+    <section id="view-practice" class="view">
+      <div class="practice-toolbar">
+        <div class="toolbar-left">
+          <button class="btn btn-sm" id="exitPracticeBtn">返回题库</button>
+          <span class="badge-soft" id="practiceModeBadge">练习模式</span>
+          <span id="qCounterText" style="font-size: 14px; font-weight: 600;">1 / 10</span>
+          <span class="lv-badge" id="qDiffBadge">Lv.3</span>
+        </div>
+        <div class="toolbar-right">
+          <span class="timer-chip" id="timerDisplay">00:00</span>
+          <button class="btn btn-sm" id="pauseBtn">暂停</button>
+          <button class="star-btn" id="starBtn" title="收藏题目" aria-label="收藏题目">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="card question-box" id="questionCard">
+        <div class="pause-overlay" id="pauseOverlay">
+          <h3>已暂停答题</h3>
+          <p style="font-size: 13px; color: var(--text-muted);">题干与选项已遮罩，计时已暂停</p>
+          <button class="btn btn-primary" id="resumeBtn">继续答题</button>
+        </div>
+
+        <div class="question-meta">
+          <span class="meta-tag" id="qDomainTag">基础护理</span>
+          <span class="meta-tag" id="qChapterTag">章节</span>
+          <span class="meta-tag sata" id="qTypeTag">Single Choice</span>
+          <button class="btn btn-sm uworld-edit-trigger" id="toggleUworldEditorBtn" type="button" style="display:none;margin-left:auto;">✏️ 补录/编辑本题</button>
+        </div>
+
+        <div id="uworldEditorPanel" class="uworld-editor-panel" style="display:none;"></div>
+
+        <div class="stem-text" id="qStemText"></div>
+        <div class="options-list" id="qOptionsList"></div>
+
+        <div class="practice-actions">
+          <button class="btn" id="prevQBtn">上一题</button>
+          <div style="display: flex; gap: 8px;">
+            <button class="btn btn-primary" id="submitQBtn">提交答案</button>
+            <button class="btn btn-primary" id="nextQBtn" style="display: none;">下一题</button>
+          </div>
+        </div>
+
+        <div class="rationale-panel" id="rationalePanel" style="display: none;">
+          <div class="rationale-header">
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <span class="result-pill" id="resultPill">正确</span>
+              <span id="correctKeysText" style="font-size: 13px; font-weight: 600;"></span>
+            </div>
+            <button class="btn btn-sm" id="addToFsrsBtn">加入 FSRS 复习</button>
+          </div>
+          <div class="rationale-body" id="rationaleText"></div>
+          <div id="uworldQuickKeyBar" class="uworld-quick-key-bar" style="display:none;"></div>
+          <div id="rationaleImagesWrap" class="stem-media-wrap" style="margin-top:10px;"></div>
+        </div>
+      </div>
+
+      <!-- CAT / 考试交卷报告 -->
+      <div class="card" id="summaryCard" style="display: none;">
+        <div class="card-header">
+          <div>
+            <div class="card-title" id="summaryTitle">本次练习报告</div>
+            <div class="card-sub" id="summarySub"></div>
+          </div>
+          <button class="btn btn-primary" id="summaryBackBtn">返回题库</button>
+        </div>
+        <div id="catChartWrap" style="display: none;">
+          <div style="font-size: 13px; font-weight: 600; margin-bottom: 6px;">CAT 难度走势（Lv.1–Lv.5）</div>
+          <svg class="cat-chart" id="catChartSvg" viewBox="0 0 600 180" preserveAspectRatio="none"></svg>
+        </div>
+        <div id="summaryStats" class="stats-grid" style="margin-top: 12px;"></div>
+      </div>
+    </section>
+
+    <!-- 医学英语词根词缀闪卡视图 -->
+    <section id="view-roots" class="view">
+      <div class="practice-toolbar">
+        <div class="toolbar-left">
+          <button class="btn btn-sm" id="exitRootsBtn">返回题库</button>
+          <span class="badge-soft">医学英语词根词缀</span>
+        </div>
+        <div class="toolbar-right">
+          <div class="segmented" style="margin-bottom:0;">
+            <button class="seg-btn active" data-roots-mode="fsrs">FSRS 记忆曲线</button>
+            <button class="seg-btn" data-roots-mode="az">A–Z 顺序</button>
+            <button class="seg-btn" data-roots-mode="list">总览列表</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card roots-studio-card" id="rootsStudioContainer"></div>
+    </section>
+
+    <!-- 2. 学习（NGN 6步框架 + 计分规则 + 高频口诀） -->
+    <section id="view-study" class="view">
+      <div class="cat-banner" style="margin-bottom: 18px;">
+        <div>
+          <h2>NCLEX-RN 高分学习中心</h2>
+          <p>浓缩 NGN 官方 6 步临床判断法、15 种新题型防丢分规则，以及 1–12 讲高频必考口诀；支持一键直练 NGN 6 步病例与 Bow-Tie 领结题。</p>
+        </div>
+        <div class="cat-actions">
+          <button class="btn btn-primary" id="startNgnCasesBtn">专练 NGN 6步病例 + 领结题</button>
+          <button class="btn" id="openAbbrFlashcardBtn">刷 100 临床缩写闪卡</button>
+        </div>
+      </div>
+
+      <div class="study-search-bar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="studySearchInput" placeholder="全局秒搜知识点（输入任意中英文，如 DKA、digoxin、血钾、胎心、胸管、委派、绝对词...）" autocomplete="off" />
+        <button class="btn btn-sm" id="studySearchClearBtn" style="display:none;">清空</button>
+      </div>
+
+      <div class="segmented study-tabs-wrap" id="studySubNav">
+        <button class="seg-btn active" data-study="ncjmm">NGN 6步判断</button>
+        <button class="seg-btn" data-study="scoring">15种题型计分</button>
+        <button class="seg-btn" data-study="ngnDecisions">NGN 决策与红旗</button>
+        <button class="seg-btn" data-study="strategies">解题策略</button>
+        <button class="seg-btn" data-study="pharmacology">36类药理总表</button>
+        <button class="seg-btn" data-study="systems">12大系统精讲</button>
+        <button class="seg-btn" data-study="klimek">高频口诀 1–12讲</button>
+        <button class="seg-btn" data-study="archer">3日考前冲刺</button>
+        <button class="seg-btn" data-study="saunders9">核心护理要点</button>
+        <button class="seg-btn" data-study="simplenursing">Simple Nursing</button>
+        <button class="seg-btn" data-study="nursingschool">护理基础笔记</button>
+        <button class="seg-btn" data-study="oet">OET 医疗英语</button>
+        <button class="seg-btn" data-study="anatomy">解剖</button>
+        <button class="seg-btn" data-study="labs">化验值与解毒剂</button>
+      </div>
+
+      <div id="studyContentContainer"></div>
+    </section>
+
+    <!-- 3. 复习（FSRS 闪卡 + 错题集） -->
+    <section id="view-review" class="view">
+      <div class="segmented">
+        <button class="seg-btn active" data-sub="fsrs">闪卡复习 (FSRS)</button>
+        <button class="seg-btn" data-sub="wrong">错题集</button>
+      </div>
+
+      <div id="review-fsrs-panel">
+        <div class="card" id="fsrsCardContainer"></div>
+      </div>
+
+      <div id="review-wrong-panel" style="display: none;">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">历史错题集</div>
+              <div class="card-sub">答错题目自动汇入，可一键专项重练</div>
+            </div>
+            <button class="btn btn-primary btn-sm" id="practiceWrongBtn">一键重练错题</button>
+          </div>
+          <div class="q-list" id="wrongList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 收藏 -->
+    <section id="view-bookmarks" class="view">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">五角星收藏夹</div>
+            <div class="card-sub">按板块筛选已收藏题目，支持一键开练</div>
+          </div>
+          <button class="btn btn-primary btn-sm" id="practiceBookmarksBtn">一键刷收藏</button>
+        </div>
+        <div class="pill-group" id="bookmarkDomainFilter" style="margin-bottom: 14px;"></div>
+        <div class="q-list" id="bookmarkList"></div>
+      </div>
+    </section>
+
+    <!-- 4. 个人（指示盘 + 数据概览 + 错题分布 + FSRS 设置） -->
+    <section id="view-profile" class="view">
+      <div class="card gauge-card">
+        <div class="gauge-wrap">
+          <svg class="gauge-svg" viewBox="0 0 140 140">
+            <circle class="gauge-track" cx="70" cy="70" r="56" />
+            <circle class="gauge-progress" id="profileGaugeRing" cx="70" cy="70" r="56" stroke-dasharray="351.86" stroke-dashoffset="351.86" />
+          </svg>
+          <div class="gauge-center">
+            <div class="gauge-pct" id="pGaugeAccuracy">0%</div>
+            <div class="gauge-label">总体正确率</div>
+          </div>
+        </div>
+        <div class="gauge-metrics">
+          <div class="gauge-metric-item">
+            <span class="gm-label">题库总题数</span>
+            <strong class="gm-val" id="pStatTotal">0</strong>
+          </div>
+          <div class="gauge-metric-item">
+            <span class="gm-label">已做题数</span>
+            <strong class="gm-val" style="color: var(--brand);" id="pStatAnswered">0</strong>
+          </div>
+          <div class="gauge-metric-item">
+            <span class="gm-label">做对题数</span>
+            <strong class="gm-val" style="color: var(--success);" id="pStatCorrect">0</strong>
+          </div>
+          <div class="gauge-metric-item">
+            <span class="gm-label">做错题数</span>
+            <strong class="gm-val" style="color: var(--danger);" id="pStatWrong">0</strong>
+          </div>
+          <div class="gauge-metric-item">
+            <span class="gm-label">完成进度</span>
+            <strong class="gm-val" id="pStatCoverage">0%</strong>
+          </div>
+          <div class="gauge-metric-item">
+            <span class="gm-label">正确率</span>
+            <strong class="gm-val" id="pStatAccuracy">0%</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- 每日 5 题连胜打卡与 7d/30d 做题曲线 -->
+      <div class="card" id="streakCurveCard">
+        <div class="card-header" style="align-items:center;">
+          <div>
+            <div class="card-title">做题曲线与连胜打卡</div>
+            <div class="card-sub">每天做对 5 道题即可自动打卡，稳步积累通过 NCLEX-RN</div>
+          </div>
+          <div class="segmented" id="curveRangeNav" style="margin-bottom:0;">
+            <button class="seg-btn active" data-range="7">7天</button>
+            <button class="seg-btn" data-range="30">30天</button>
+          </div>
+        </div>
+        <div class="streak-kpi-row">
+          <div class="streak-kpi">
+            <span class="streak-kpi-label">当前连胜</span>
+            <strong class="streak-kpi-val" id="streakCurrentVal">0 天</strong>
+          </div>
+          <div class="streak-kpi">
+            <span class="streak-kpi-label">历史最长</span>
+            <strong class="streak-kpi-val" id="streakBestVal">0 天</strong>
+          </div>
+          <div class="streak-kpi">
+            <span class="streak-kpi-label">今日打卡进度</span>
+            <strong class="streak-kpi-val" id="streakTodayVal">0 / 5 题</strong>
+          </div>
+        </div>
+        <div class="curve-chart-wrap" id="practiceCurveChart"></div>
+      </div>
+
+      <!-- 怎么学 RN？/ 不知道怎么开始？个性化规划模块（默认收起） -->
+      <div class="card planner-card" id="rnPlannerCard">
+        <div class="planner-header" id="plannerHeaderToggle">
+          <div style="flex:1;min-width:0;">
+            <div class="planner-title-row">
+              <span class="card-title">怎么学 RN？</span>
+              <span class="planner-sub-pill">不知道怎么开始？</span>
+            </div>
+            <div class="planner-headline" id="plannerHeadlinePreview">花 1 分钟回答几个问题，生成专属于你的国际护士（NCLEX-RN）起步路线图，告别焦虑与盲目刷题。</div>
+          </div>
+          <button class="btn btn-primary btn-sm" id="plannerToggleBtn" type="button">展开</button>
+        </div>
+        <div class="planner-body hidden" id="plannerBody"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">各章节错题统计</div>
+            <div class="card-sub">成人护理、妇儿护理、基础护理、委派法律与管理、药理学、精神心理分别做错题数（点击可重练错题）</div>
+          </div>
+        </div>
+        <div class="bar-list" id="domainAnalyticsList"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">FSRS 记忆曲线参数设置</div>
+            <div class="card-sub">自定义目标记忆保留率与每日复习上限</div>
+          </div>
+          <button class="btn btn-sm" id="resetFsrsSettingsBtn">恢复默认</button>
+        </div>
+        <div class="settings-grid">
+          <div class="field">
+            <label for="fsrsRetentionInput">目标记忆保留率：<span id="fsrsRetentionVal">0.90</span></label>
+            <input type="range" id="fsrsRetentionInput" min="0.70" max="0.97" step="0.01" value="0.90" />
+          </div>
+          <div class="field">
+            <label for="fsrsDailyLimitInput">每日复习上限</label>
+            <input type="number" id="fsrsDailyLimitInput" min="5" max="500" value="50" />
+          </div>
+          <div class="field">
+            <label for="fsrsMaxIntervalInput">最大复习间隔（天）</label>
+            <input type="number" id="fsrsMaxIntervalInput" min="30" max="3650" value="365" />
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="accountCard" style="display: none;"></div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">本地记录管理</div>
+            <div class="card-sub">管理当前浏览器中保存的学习与练习进度</div>
+          </div>
+          <button class="btn btn-danger-soft btn-sm" id="clearProgressBtn">清空本地记录</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="移动端主导航">
+    <button class="nav-item active" data-tab="qbank">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      题库
+    </button>
+    <button class="nav-item" data-tab="study">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      学习
+    </button>
+    <button class="nav-item" data-tab="review">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+      复习
+    </button>
+    <button class="nav-item" data-tab="bookmarks">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      收藏
+    </button>
+    <button class="nav-item" data-tab="profile">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      个人
+    </button>
+  </nav>
+
+  <script src="med-roots.js"></script>
+  <!-- 无纸化手写笔记画布 + 右侧七彩笔侧边栏 -->
+  <canvas id="paperlessNoteCanvas" class="paperless-canvas" aria-hidden="true"></canvas>
+
+  <aside class="annotator-dock collapsed" id="annotatorDock" aria-label="七彩荧光笔与手写笔记工具栏">
+    <button class="dock-toggle-btn" id="dockToggleBtn" title="展开/收起七彩笔与笔记">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+      <span class="dock-toggle-label">笔记</span>
+    </button>
+
+    <div class="dock-panel" id="dockPanel">
+      <div class="dock-section">
+        <button class="dock-tool-btn active" data-tool="off" title="正常浏览模式">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></svg>
+          <span>浏览</span>
+        </button>
+        <button class="dock-tool-btn" data-tool="highlight" title="荧光笔：点击或涂抹任意词句高亮">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l-6 6v3h9l3-3"/><path d="M22 12l-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></svg>
+          <span>高亮</span>
+        </button>
+        <button class="dock-tool-btn" data-tool="pen" title="手写笔：无纸化自由批注">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></svg>
+          <span>手写</span>
+        </button>
+        <button class="dock-tool-btn" data-tool="eraser" title="橡皮擦：擦除高亮或手写笔迹">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20H7L3 16c-.8-.8-.8-2 0-2.8L13.4 2.8c.8-.8 2-.8 2.8 0L21 7.6c.8.8.8 2 0 2.8L11.4 20"/></svg>
+          <span>擦除</span>
+        </button>
+      </div>
+
+      <div class="dock-divider"></div>
+
+      <div class="dock-colors" id="dockColors" aria-label="七彩笔颜色">
+        <button class="color-dot" data-color="red" style="--c:#FF5A5F;" title="红色"></button>
+        <button class="color-dot" data-color="orange" style="--c:#FF9F1C;" title="橙色"></button>
+        <button class="color-dot active" data-color="yellow" style="--c:#FACC15;" title="黄色"></button>
+        <button class="color-dot" data-color="green" style="--c:#2EC4B6;" title="绿色"></button>
+        <button class="color-dot" data-color="cyan" style="--c:#38BDF8;" title="青色"></button>
+        <button class="color-dot" data-color="blue" style="--c:#6366F1;" title="蓝色"></button>
+        <button class="color-dot" data-color="purple" style="--c:#C084FC;" title="紫色"></button>
+      </div>
+
+      <div class="dock-divider"></div>
+
+      <div class="dock-sizes" id="dockSizes" title="笔迹粗细">
+        <button class="size-dot" data-size="2" title="细"><i style="width:4px;height:4px;"></i></button>
+        <button class="size-dot active" data-size="4" title="中"><i style="width:7px;height:7px;"></i></button>
+        <button class="size-dot" data-size="8" title="粗"><i style="width:11px;height:11px;"></i></button>
+      </div>
+
+      <div class="dock-divider"></div>
+
+      <div class="dock-actions">
+        <button class="dock-act-btn" id="dockUndoBtn" title="撤回上一笔">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>
+        </button>
+        <button class="dock-act-btn danger" id="dockClearBtn" title="清空本页高亮与手写笔记">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="questions.js"></script>
+  <script src="ngn-extra.js"></script>
+  <script src="archer-extra.js"></script>
+  <script src="csv-extra.js"></script>
+  <script src="saunders9-extra.js"></script>
+  <script src="uworld-extra.js"></script>
+  <script src="study-data.js"></script>
+  <script src="study-saunders.js"></script>
+  <script src="study-saunders9.js"></script>
+  <script src="study-simplenursing.js"></script>
+  <script src="study-sn-1.js"></script>
+  <script src="study-sn-2.js"></script>
+  <script src="study-sn-3.js"></script>
+  <script src="study-sn-4.js"></script>
+  <script src="study-sn-5.js"></script>
+  <script src="study-klimek.js"></script>
+  <script>
+    if (window.SN_PARTS && window.SN_PARTS.length) window.SIMPLE_NURSING_STUDY_DATA = window.SN_PARTS;
+    if (window.KLIMEK_DEEP && window.KLIMEK_DEEP.length && window.STUDY_HUB_DATA) window.STUDY_HUB_DATA.klimek = window.KLIMEK_DEEP;
+  </script>
+  <script src="study-nursingschool.js"></script>
+  <script src="study-oet.js"></script>
+  <script src="study-anatomy.js"></script>
+  <script src="study-archer.js"></script>
+  <script src="study-planner.js"></script>
+  <script src="./vendor/supabase.min.js"></script>
+  <script src="./supabase-config.js"></script>
+  <script src="./cloud-sync.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

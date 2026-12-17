@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="68" fill="#EEF9EE"/>
+  <text x="32" y="30" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" font-weight="700" fill="#2E7D32">头部与神经 · NCLEX-RN 高频中英双语图谱</text>
+  <text x="32" y="54" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="20" font-weight="700" fill="#1B2E1E">12 对脑神经功能总览 (12 Cranial Nerves Overview)</text>
+  <line x1="0" y1="68" x2="960" y2="68" stroke="#BFE6C1" stroke-width="2"/>
+  <line x1="480" y1="95" x2="480" y2="445" stroke="#DCECD9" stroke-width="3" stroke-dasharray="6,6"/>
+  <line x1="464" y1="144" x2="480" y2="144" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="480" cy="144" r="5" fill="#4CAF50"/>
+  <rect x="32" y="88" width="432" height="112" rx="12" fill="#EEF9EE" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="54" cy="114" r="12" fill="#4CAF50"/>
+  <text x="54" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="74" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#1B5E20">嗅神经 &amp; 视神经</text>
+  <text x="74" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">CN I Olfactory &amp; CN II Optic</text>
+  <text x="50" y="170" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">嗅觉与视力视野，瞳孔对光反射传入</text>
+  <line x1="496" y1="144" x2="480" y2="144" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="480" cy="144" r="5" fill="#F59E0B"/>
+  <rect x="496" y="88" width="432" height="112" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="518" cy="114" r="12" fill="#F59E0B"/>
+  <text x="518" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="538" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#92400E">动眼/滑车/外展神经</text>
+  <text x="538" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">CN III, IV, VI Oculomotor/Trochlear/Abducens</text>
+  <text x="514" y="170" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">控制眼球六方向运动与瞳孔缩小(CN III)</text>
+  <line x1="464" y1="274" x2="480" y2="274" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="480" cy="274" r="5" fill="#DC2626"/>
+  <rect x="32" y="218" width="432" height="112" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="54" cy="244" r="12" fill="#DC2626"/>
+  <text x="54" y="249" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="74" y="249" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#991B1B">三叉神经 &amp; 面神经</text>
+  <text x="74" y="270" font-family="Arial" font-size="13" font-weight="700" fill="#334155">CN V Trigeminal &amp; CN VII Facial</text>
+  <text x="50" y="300" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">面部感觉咀嚼(V)；面部表情与舌前2/3味觉(VII)</text>
+  <line x1="496" y1="274" x2="480" y2="274" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="480" cy="274" r="5" fill="#0D9488"/>
+  <rect x="496" y="218" width="432" height="112" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="518" cy="244" r="12" fill="#0D9488"/>
+  <text x="518" y="249" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="538" y="249" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#115E59">前庭蜗神经</text>
+  <text x="538" y="270" font-family="Arial" font-size="13" font-weight="700" fill="#334155">CN VIII Vestibulocochlear</text>
+  <text x="514" y="300" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">听觉与平衡功能，耳毒性药物监测重点</text>
+  <line x1="464" y1="404" x2="480" y2="404" stroke="#EA580C" stroke-width="2"/>
+  <circle cx="480" cy="404" r="5" fill="#EA580C"/>
+  <rect x="32" y="348" width="432" height="112" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <circle cx="54" cy="374" r="12" fill="#EA580C"/>
+  <text x="54" y="379" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="74" y="379" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#9A3412">舌咽神经 &amp; 迷走神经</text>
+  <text x="74" y="400" font-family="Arial" font-size="13" font-weight="700" fill="#334155">CN IX Glossopharyngeal &amp; CN X Vagus</text>
+  <text x="50" y="430" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">咽反射(Gag Reflex)、吞咽与副交感心率调控</text>
+  <line x1="496" y1="404" x2="480" y2="404" stroke="#9333EA" stroke-width="2"/>
+  <circle cx="480" cy="404" r="5" fill="#9333EA"/>
+  <rect x="496" y="348" width="432" height="112" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2"/>
+  <circle cx="518" cy="374" r="12" fill="#9333EA"/>
+  <text x="518" y="379" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">6</text>
+  <text x="538" y="379" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#581C87">副神经 &amp; 舌下神经</text>
+  <text x="538" y="400" font-family="Arial" font-size="13" font-weight="700" fill="#334155">CN XI Accessory &amp; CN XII Hypoglossal</text>
+  <text x="514" y="430" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">耸肩转头(XI)；伸舌居中，偏斜提示病侧损伤(XII)</text>
+  <rect x="32" y="478" width="896" height="58" rx="12" fill="#F4FAF4" stroke="#4CAF50" stroke-width="2"/>
+  <text x="52" y="512" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#1B5E20">NCLEX 核心考点：CN IX/X 管吞咽与咽反射(防误吸)；CN II/III 管瞳孔对光反射</text>
+</svg>

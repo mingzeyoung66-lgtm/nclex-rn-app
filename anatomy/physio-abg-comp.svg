@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="960" height="68" fill="#EEF9EE"/>
+  <text x="32" y="30" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" font-weight="700" fill="#2E7D32">细胞·酸碱·电解质 · NCLEX-RN 高频中英双语图谱</text>
+  <text x="32" y="54" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="20" font-weight="700" fill="#1B2E1E">呼吸与肾脏酸碱代偿机制 (ABG Compensation Mechanism)</text>
+  <line x1="0" y1="68" x2="960" y2="68" stroke="#BFE6C1" stroke-width="2"/>
+  <line x1="480" y1="95" x2="480" y2="445" stroke="#DCECD9" stroke-width="3" stroke-dasharray="6,6"/>
+  <line x1="464" y1="170" x2="480" y2="170" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="480" cy="170" r="5" fill="#4CAF50"/>
+  <rect x="32" y="88" width="432" height="165" rx="12" fill="#EEF9EE" stroke="#4CAF50" stroke-width="2"/>
+  <circle cx="54" cy="114" r="12" fill="#4CAF50"/>
+  <text x="54" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="74" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#1B5E20">肺脏代偿（数分钟起效）</text>
+  <text x="74" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Lungs (Fast: Minutes)</text>
+  <text x="50" y="170" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">代谢性酸中毒时加深加快呼吸(Kussmaul)排出 CO2</text>
+  <line x1="496" y1="170" x2="480" y2="170" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="480" cy="170" r="5" fill="#F59E0B"/>
+  <rect x="496" y="88" width="432" height="165" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="518" cy="114" r="12" fill="#F59E0B"/>
+  <text x="518" y="119" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="538" y="119" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#92400E">肾脏代偿（数小时至数天）</text>
+  <text x="538" y="140" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Kidneys (Slow: Hours–Days)</text>
+  <text x="514" y="170" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#1B2E1E">呼吸性酸中毒时肾小管重吸收 HCO3- 并排出 H+</text>
+  <line x1="464" y1="353" x2="480" y2="353" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="480" cy="353" r="5" fill="#DC2626"/>
+  <rect x="32" y="271" width="432" height="165" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="54" cy="297" r="12" fill="#DC2626"/>
+  <text x="54" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="74" y="302" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#991B1B">未代偿</text>
+  <text x="74" y="323" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Uncompensated</text>
+  <text x="50" y="349" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="12.5" fill="#1B2E1E">pH 异常，仅 PaCO2 或 HCO3- 其中一项异常，另一项</text>
+  <text x="50" y="369" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="12.5" fill="#1B2E1E">正常</text>
+  <line x1="496" y1="353" x2="480" y2="353" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="480" cy="353" r="5" fill="#0D9488"/>
+  <rect x="496" y="271" width="432" height="165" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="518" cy="297" r="12" fill="#0D9488"/>
+  <text x="518" y="302" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="538" y="302" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#115E59">完全代偿</text>
+  <text x="538" y="323" font-family="Arial" font-size="13" font-weight="700" fill="#334155">Fully Compensated</text>
+  <text x="514" y="349" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="12.5" fill="#1B2E1E">pH 已回到 7.35–7.45，以 pH 偏 &lt;7.40</text>
+  <text x="514" y="369" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="12.5" fill="#1B2E1E">(酸) 或 &gt;7.40(碱) 判原发</text>
+  <rect x="32" y="478" width="896" height="58" rx="12" fill="#F4FAF4" stroke="#4CAF50" stroke-width="2"/>
+  <text x="52" y="512" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#1B5E20">NCLEX 核心考点：pH 回到 7.35–7.45 正常范围但 PaCO2 和 HCO3- 均异常 = 完全代偿；pH 仍异常且两者均偏 = 部分代偿</text>
+</svg>

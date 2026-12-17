@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="480" y="38" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="22" font-weight="700" fill="#1B2E1E">Renal Tubule Reabsorption &amp; Diuretic Sites 肾小管代谢与利尿剂靶点</text>
+  <line x1="60" y1="54" x2="900" y2="54" stroke="#DCECD9" stroke-width="2"/>
+
+  <!-- Nephron Schematic Path -->
+  <!-- Glomerulus -->
+  <circle cx="110" cy="170" r="34" fill="#FEE2E2" stroke="#DC2626" stroke-width="4"/>
+  <text x="110" y="166" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#991B1B">Glomerulus</text>
+  <text x="110" y="183" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#991B1B">肾小球</text>
+
+  <!-- PCT -->
+  <path d="M 144 170 L 310 170" fill="none" stroke="#F59E0B" stroke-width="22" stroke-linecap="round"/>
+  <!-- Loop of Henle -->
+  <path d="M 310 170 L 310 430 C 310 470, 450 470, 450 430 L 450 170" fill="none" stroke="#EA580C" stroke-width="18" stroke-linecap="round"/>
+  <!-- DCT -->
+  <path d="M 450 170 L 670 170" fill="none" stroke="#16A34A" stroke-width="22" stroke-linecap="round"/>
+  <!-- Collecting Duct -->
+  <path d="M 670 170 L 670 470" fill="none" stroke="#0D9488" stroke-width="24" stroke-linecap="round"/>
+
+  <!-- Segment Cards -->
+  <!-- 1. PCT -->
+  <rect x="155" y="74" width="210" height="76" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="260" y="96" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" font-weight="700" fill="#92400E">1. PCT 近曲小管</text>
+  <text x="260" y="115" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#1B2E1E">重吸收 65% Na+/水、100% 葡萄糖</text>
+  <text x="260" y="134" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" font-weight="700" fill="#B45309">靶点：Acetazolamide 乙酰唑胺</text>
+
+  <!-- 2. Loop of Henle -->
+  <rect x="40" y="340" width="245" height="106" rx="10" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="162" y="364" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" font-weight="700" fill="#9A3412">2. Loop of Henle 髓袢升支粗段</text>
+  <text x="162" y="384" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#1B2E1E">Na+-K+-2Cl- 同向转运（浓缩尿液核心）</text>
+  <text x="162" y="404" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" font-weight="700" fill="#C2410C">靶点：Furosemide 袢利尿剂（最强）</text>
+  <text x="162" y="424" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#DC2626">副作用：低血钾 K+↓、耳毒性</text>
+
+  <!-- 3. DCT -->
+  <rect x="455" y="74" width="240" height="76" rx="10" fill="#EEF9EE" stroke="#4CAF50" stroke-width="2"/>
+  <text x="575" y="96" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" font-weight="700" fill="#1B5E20">3. DCT 远曲小管</text>
+  <text x="575" y="115" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#1B2E1E">重吸收 Na+/Cl- 及 Ca2+（PTH 调控）</text>
+  <text x="575" y="134" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" font-weight="700" fill="#2E7D32">靶点：Hydrochlorothiazide 噻嗪类</text>
+
+  <!-- 4. Collecting Duct -->
+  <rect x="705" y="220" width="235" height="145" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="822" y="246" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" font-weight="700" fill="#115E59">4. Collecting Duct 集合管</text>
+  <text x="822" y="268" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#1B2E1E">• Aldosterone 醛固酮：保钠排钾</text>
+  <text x="822" y="290" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#1B2E1E">• ADH 抗利尿激素：重吸收纯水</text>
+  <text x="822" y="314" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" font-weight="700" fill="#0F766E">靶点：Spironolactone 螺内酯</text>
+  <text x="822" y="336" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#DC2626">副作用：高血钾 K+↑（禁补钾）</text>
+
+  <text x="670" y="505" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#0F766E">↓ Urine 终尿排出 (1–2 L/day)</text>
+</svg>

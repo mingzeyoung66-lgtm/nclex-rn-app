@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="480" y="38" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="22" font-weight="700" fill="#1B2E1E">RAAS Pathway: Blood Pressure &amp; Sodium Metabolism 肾素-血管紧张素-醛固酮系统</text>
+  <line x1="60" y1="54" x2="900" y2="54" stroke="#DCECD9" stroke-width="2"/>
+
+  <!-- Step 1: Trigger -->
+  <rect x="40" y="90" width="220" height="84" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="150" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#991B1B">低血压 / 低肾灌注 / 低血钠</text>
+  <text x="150" y="140" text-anchor="middle" font-family="Arial" font-size="12" fill="#7F1D1D">BP ↓ / Renal Perfusion ↓ / Na+ ↓</text>
+  <text x="150" y="160" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#991B1B">刺激肾小球旁器 (JG Cells)</text>
+
+  <!-- Arrow 1 -->
+  <line x1="260" y1="132" x2="320" y2="132" stroke="#4CAF50" stroke-width="3"/>
+  <polygon points="320,126 334,132 320,138" fill="#4CAF50"/>
+
+  <!-- Step 2: Renin + Angiotensinogen -->
+  <rect x="335" y="84" width="250" height="96" rx="12" fill="#EEF9EE" stroke="#4CAF50" stroke-width="2"/>
+  <text x="460" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#1B5E20">Renin 肾素 (Kidney)</text>
+  <text x="460" y="135" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#1B2E1E">催化肝脏生成的 Angiotensinogen</text>
+  <text x="460" y="158" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#2E7D32">→ Angiotensin I (血管紧张素 I)</text>
+
+  <!-- Arrow 2 -->
+  <line x1="585" y1="132" x2="650" y2="132" stroke="#4CAF50" stroke-width="3"/>
+  <polygon points="650,126 664,132 650,138" fill="#4CAF50"/>
+
+  <!-- Step 3: ACE in Lungs -->
+  <rect x="665" y="84" width="255" height="96" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="792" y="112" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="15" font-weight="700" fill="#92400E">ACE 转换酶 (Lungs 肺部)</text>
+  <text x="792" y="135" text-anchor="middle" font-family="Arial" font-size="13" font-weight="700" fill="#B45309">→ Angiotensin II (血管紧张素 II)</text>
+  <text x="792" y="160" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" font-weight="700" fill="#DC2626">阻断药：ACEI (-pril) 普利类</text>
+
+  <!-- Down arrows from Ang II -->
+  <line x1="792" y1="180" x2="792" y2="230" stroke="#4CAF50" stroke-width="3"/>
+  <line x1="180" y1="230" x2="792" y2="230" stroke="#4CAF50" stroke-width="3"/>
+  <line x1="180" y1="230" x2="180" y2="265" stroke="#4CAF50" stroke-width="3"/>
+  <line x1="480" y1="230" x2="480" y2="265" stroke="#4CAF50" stroke-width="3"/>
+  <line x1="792" y1="230" x2="792" y2="265" stroke="#4CAF50" stroke-width="3"/>
+
+  <!-- Effect 1: Vasoconstriction -->
+  <rect x="55" y="268" width="250" height="120" rx="12" fill="#F4FAF4" stroke="#4CAF50" stroke-width="2"/>
+  <text x="180" y="296" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#1B5E20">1. 强效血管收缩</text>
+  <text x="180" y="318" text-anchor="middle" font-family="Arial" font-size="12" fill="#1B2E1E">Systemic Vasoconstriction</text>
+  <text x="180" y="342" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#1B2E1E">外周阻力 SVR ↑ → 血压迅速升高</text>
+  <text x="180" y="368" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" font-weight="700" fill="#DC2626">阻断药：ARB (-sartan) 沙坦类</text>
+
+  <!-- Effect 2: Aldosterone -->
+  <rect x="355" y="268" width="250" height="120" rx="12" fill="#F4FAF4" stroke="#4CAF50" stroke-width="2"/>
+  <text x="480" y="296" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#1B5E20">2. 肾上腺皮质释放醛固酮</text>
+  <text x="480" y="318" text-anchor="middle" font-family="Arial" font-size="12" fill="#1B2E1E">Aldosterone (Adrenal Cortex)</text>
+  <text x="480" y="342" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#1B2E1E">肾小管保 Na+、保水、排 K+</text>
+  <text x="480" y="368" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" font-weight="700" fill="#DC2626">阻断药：Spironolactone 螺内酯</text>
+
+  <!-- Effect 3: ADH -->
+  <rect x="665" y="268" width="250" height="120" rx="12" fill="#F4FAF4" stroke="#4CAF50" stroke-width="2"/>
+  <text x="790" y="296" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="14" font-weight="700" fill="#1B5E20">3. 垂体后叶释放 ADH</text>
+  <text x="790" y="318" text-anchor="middle" font-family="Arial" font-size="12" fill="#1B2E1E">Antidiuretic Hormone</text>
+  <text x="790" y="342" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#1B2E1E">集合管重吸收纯水 → 血容量 ↑</text>
+  <text x="790" y="368" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei" font-size="12" fill="#2E7D32">口渴中枢兴奋 → 饮水增加</text>
+
+  <!-- Outcome Banner -->
+  <rect x="140" y="435" width="680" height="72" rx="14" fill="#EEF9EE" stroke="#4CAF50" stroke-width="2.5"/>
+  <text x="480" y="466" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="16" font-weight="700" fill="#1B5E20">最终结果：血容量 ↑ + 外周阻力 ↑ → 血压 BP ↑ + 肾灌注恢复</text>
+  <text x="480" y="492" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Arial" font-size="13" fill="#5C7260">NCLEX 必考：ACEI/ARB 与螺内酯均会抑制醛固酮 → 监测高血钾 (Hyperkalemia) 与肾功能 (Cr/BUN)</text>
+</svg>
