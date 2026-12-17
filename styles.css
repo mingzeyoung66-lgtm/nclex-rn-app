@@ -2381,7 +2381,8 @@ body.auth-locked .topbar,
 body.auth-locked main.container,
 body.auth-locked .bottom-nav,
 body.auth-locked .annotator-dock,
-body.auth-locked .paperless-canvas {
+body.auth-locked .paperless-canvas,
+body.auth-locked .lg-ambient-bg {
   display: none !important;
 }
 
@@ -2582,8 +2583,13 @@ body.auth-locked .paperless-canvas {
 }
 
 @media (max-width: 768px) {
-  .account-email-chip {
+  .account-email-chip,
+  .topbar-logout-btn {
     display: none;
+  }
+  .sync-pill {
+    padding: 3px 8px;
+    font-size: 11px;
   }
 }
 

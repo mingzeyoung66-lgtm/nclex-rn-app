@@ -465,6 +465,10 @@
       bootCallback();
     }
 
+    window.requestAnimationFrame(() => {
+      window.dispatchEvent(new Event("resize"));
+    });
+
     if (dirty.core || dirty.planner || dirty.notes) {
       syncNow();
     }

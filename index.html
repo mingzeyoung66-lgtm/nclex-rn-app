@@ -13,6 +13,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="liquid-glass.css" />
 </head>
 <body class="auth-locked">
   <div id="authGateOverlay" class="auth-gate-overlay" role="dialog" aria-modal="true" aria-labelledby="authGateTitle">
@@ -37,6 +38,7 @@
       <p class="auth-quiet-note">本系统为受控授权使用，账号请联系管理员获取。</p>
     </div>
   </div>
+  <div class="lg-ambient-bg" aria-hidden="true"></div>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand" id="brandHomeBtn">
@@ -595,5 +597,6 @@
   <script src="./supabase-config.js"></script>
   <script src="./cloud-sync.js"></script>
   <script src="app.js"></script>
+  <script src="liquid-glass.js" defer></script>
 </body>
 </html>

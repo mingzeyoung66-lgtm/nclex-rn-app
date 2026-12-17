@@ -7,12 +7,11 @@
 "use strict";
 
 const CACHE_PREFIX = "rn-pwa-";
-const CACHE_NAME = "rn-pwa-v2";
+const CACHE_NAME = "rn-pwa-v3";
 
 const CORE_ASSETS = [
   "./",
   "./index.html",
-  "./index-liquid-glass.html",
   "./styles.css",
   "./liquid-glass.css",
   "./vendor/supabase.min.js",
