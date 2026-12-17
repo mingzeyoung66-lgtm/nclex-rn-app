@@ -2504,6 +2504,30 @@ body.auth-locked .lg-ambient-bg {
   text-align: center;
 }
 
+.auth-mode-switch {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.auth-link-btn {
+  background: transparent;
+  border: none;
+  padding: 4px 8px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #3898EC;
+  cursor: pointer;
+}
+
+.auth-link-btn:hover {
+  color: #2582D4;
+  text-decoration: underline;
+}
+
+.auth-error.auth-success {
+  color: #16A34A;
+}
+
 /* Topbar Account & Sync Status */
 .topbar-account-bar {
   display: inline-flex;

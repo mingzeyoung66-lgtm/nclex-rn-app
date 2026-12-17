@@ -7,7 +7,7 @@
 "use strict";
 
 const CACHE_PREFIX = "rn-pwa-";
-const CACHE_NAME = "rn-pwa-v3";
+const CACHE_NAME = "rn-pwa-v4";
 
 const CORE_ASSETS = [
   "./",

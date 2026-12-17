@@ -597,54 +597,181 @@
     if (errEl) errEl.textContent = message || "";
   }
 
-  function bindLoginForm() {
-    const form = document.getElementById("authLoginForm");
+  function bindAuthForms() {
+    const loginForm = document.getElementById("authLoginForm");
+    const registerForm = document.getElementById("authRegisterForm");
+    const titleEl = document.getElementById("authGateTitle");
+    const subEl = document.getElementById("authGateSub");
+    const showRegisterBtn = document.getElementById("showRegisterBtn");
+    const showLoginBtn = document.getElementById("showLoginBtn");
+
     const emailInput = document.getElementById("authEmailInput");
     const pwdInput = document.getElementById("authPasswordInput");
     const submitBtn = document.getElementById("authSubmitBtn");
     const errEl = document.getElementById("authErrorText");
-    if (!form) return;
 
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      if (!client) {
-        if (errEl) errEl.textContent = "云端配置未加载，请检查网络或配置。";
-        return;
-      }
-      const email = (emailInput.value || "").trim();
-      const password = pwdInput.value || "";
-      if (!email || !password) {
-        if (errEl) errEl.textContent = "请输入账号邮箱和密码。";
-        return;
-      }
-      if (errEl) errEl.textContent = "";
-      submitBtn.disabled = true;
-      submitBtn.textContent = "登录中…";
+    const regCodeInput = document.getElementById("regCodeInput");
+    const regEmailInput = document.getElementById("regEmailInput");
+    const regPwdInput = document.getElementById("regPasswordInput");
+    const regConfirmInput = document.getElementById("regConfirmPasswordInput");
+    const regSubmitBtn = document.getElementById("regSubmitBtn");
+    const regErrEl = document.getElementById("regErrorText");
 
-      try {
-        const { data, error } = await client.auth.signInWithPassword({ email, password });
-        if (error) throw error;
-        if (!data || !data.user) throw new Error("未获取到用户信息");
-        pwdInput.value = "";
-        await hydrateAndUnlock(data.user);
-      } catch (err) {
-        const msg = err && err.message ? err.message : "登录失败";
-        if (/invalid login credentials/i.test(msg)) {
-          errEl.textContent = "账号或密码错误，请核对后重试。";
-        } else if (/banned/i.test(msg)) {
-          errEl.textContent = "该账号已被停用，请联系管理员。";
-        } else {
-          errEl.textContent = `登录失败：${msg}`;
+    function switchAuthMode(toRegister) {
+      if (loginForm) loginForm.style.display = toRegister ? "none" : "block";
+      if (registerForm) registerForm.style.display = toRegister ? "block" : "none";
+      if (titleEl) titleEl.textContent = toRegister ? "国际护士练习题 · 邀请码注册" : "国际护士练习题 · 登录";
+      if (subEl) {
+        subEl.textContent = toRegister
+          ? "输入管理员发放的一次性邀请码即可开通专属云端账号"
+          : "请登录账号以同步做题进度、错题本、收藏与 FSRS 复习曲线";
+      }
+      if (errEl) {
+        errEl.textContent = "";
+        errEl.classList.remove("auth-success");
+      }
+      if (regErrEl) {
+        regErrEl.textContent = "";
+        regErrEl.classList.remove("auth-success");
+      }
+    }
+
+    if (showRegisterBtn) {
+      showRegisterBtn.addEventListener("click", () => switchAuthMode(true));
+    }
+    if (showLoginBtn) {
+      showLoginBtn.addEventListener("click", () => switchAuthMode(false));
+    }
+
+    if (loginForm) {
+      loginForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        if (!client) {
+          if (errEl) errEl.textContent = "云端配置未加载，请检查网络或配置。";
+          return;
         }
-        submitBtn.disabled = false;
-        submitBtn.textContent = "登录";
-      }
-    });
+        const email = (emailInput.value || "").trim();
+        const password = pwdInput.value || "";
+        if (!email || !password) {
+          if (errEl) errEl.textContent = "请输入账号邮箱和密码。";
+          return;
+        }
+        if (errEl) {
+          errEl.textContent = "";
+          errEl.classList.remove("auth-success");
+        }
+        submitBtn.disabled = true;
+        submitBtn.textContent = "登录中…";
+
+        try {
+          const { data, error } = await client.auth.signInWithPassword({ email, password });
+          if (error) throw error;
+          if (!data || !data.user) throw new Error("未获取到用户信息");
+          pwdInput.value = "";
+          await hydrateAndUnlock(data.user);
+        } catch (err) {
+          const msg = err && err.message ? err.message : "登录失败";
+          if (/invalid login credentials/i.test(msg)) {
+            errEl.textContent = "账号或密码错误，请核对后重试。";
+          } else if (/banned/i.test(msg)) {
+            errEl.textContent = "该账号已被停用，请联系管理员。";
+          } else {
+            errEl.textContent = `登录失败：${msg}`;
+          }
+          submitBtn.disabled = false;
+          submitBtn.textContent = "登录";
+        }
+      });
+    }
+
+    if (registerForm) {
+      registerForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        if (!client || !cfg.url || !cfg.anonKey) {
+          if (regErrEl) regErrEl.textContent = "云端配置未加载，请检查网络或配置。";
+          return;
+        }
+        const code = (regCodeInput.value || "").trim();
+        const email = (regEmailInput.value || "").trim().toLowerCase();
+        const password = regPwdInput.value || "";
+        const confirmPwd = regConfirmInput.value || "";
+
+        if (regErrEl) {
+          regErrEl.textContent = "";
+          regErrEl.classList.remove("auth-success");
+        }
+        if (code.length < 4) {
+          regErrEl.textContent = "请输入有效的邀请码。";
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          regErrEl.textContent = "请输入有效的邮箱地址。";
+          return;
+        }
+        if (password.length < 6) {
+          regErrEl.textContent = "密码至少需要 6 位字符。";
+          return;
+        }
+        if (password !== confirmPwd) {
+          regErrEl.textContent = "两次输入的密码不一致。";
+          return;
+        }
+
+        regSubmitBtn.disabled = true;
+        regSubmitBtn.textContent = "验证并注册中…";
+
+        try {
+          const resp = await fetch(`${cfg.url.replace(/\/+$/, "")}/functions/v1/register-with-invite`, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              apikey: cfg.anonKey
+            },
+            body: JSON.stringify({ code, email, password })
+          });
+
+          const data = await resp.json().catch(() => ({}));
+          if (!resp.ok) {
+            throw new Error(data.error || "注册失败，请检查邀请码或稍后重试");
+          }
+
+          regSubmitBtn.textContent = "注册成功，正在登录…";
+          const { data: loginData, error: loginErr } = await client.auth.signInWithPassword({
+            email,
+            password
+          });
+
+          regCodeInput.value = "";
+          regPwdInput.value = "";
+          regConfirmInput.value = "";
+
+          if (loginErr || !loginData || !loginData.user) {
+            switchAuthMode(false);
+            if (emailInput) emailInput.value = email;
+            if (errEl) {
+              errEl.textContent = "注册成功！请使用刚才设置的邮箱和密码登录。";
+              errEl.classList.add("auth-success");
+            }
+            regSubmitBtn.disabled = false;
+            regSubmitBtn.textContent = "使用邀请码注册";
+            return;
+          }
+
+          await hydrateAndUnlock(loginData.user);
+        } catch (err) {
+          if (regErrEl) {
+            regErrEl.textContent = err && err.message ? err.message : "注册失败，请稍后重试。";
+          }
+          regSubmitBtn.disabled = false;
+          regSubmitBtn.textContent = "使用邀请码注册";
+        }
+      });
+    }
   }
 
   async function initGate(onReady) {
     bootCallback = onReady;
-    bindLoginForm();
+    bindAuthForms();
 
     if (!sdk || typeof sdk.createClient !== "function" || !cfg.url || !cfg.anonKey) {
       showLoginGate("Supabase SDK 或配置缺失，无法初始化登录。");
